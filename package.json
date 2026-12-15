@@ -1,0 +1,13 @@
+{
+  "name": "mint",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @mint/web",
+    "dev:scanner": "npm run dev --workspace @mint/scanner",
+    "build:web": "npm run build --workspace @mint/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": { "node": ">=20.11.0" }
+}
